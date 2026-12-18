@@ -1,0 +1,161 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+:root {
+  color-scheme: dark;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  font-family: var(--font-sans);
+  background-color: #1a1d23;
+  color: #e6eaf0;
+}
+
+/* FL Studio inspired tactile hardware sliders */
+input[type="range"].studio-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 100%;
+  height: 5px;
+  border-radius: 999px;
+  background: #14171b;
+  border: 1px solid #353b46;
+  outline: none;
+  cursor: pointer;
+}
+
+input[type="range"].studio-slider:focus-visible {
+  box-shadow: 0 0 0 3px rgba(255, 140, 36, 0.3);
+}
+
+input[type="range"].studio-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: #c9d1de;
+  border: 2px solid #1e2229;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.45);
+  transition: transform 120ms cubic-bezier(0.16, 1, 0.3, 1), background-color 120ms ease;
+}
+
+input[type="range"].studio-slider::-webkit-slider-thumb:hover {
+  transform: scale(1.14);
+  background: #ff8c24;
+}
+
+input[type="range"].studio-slider::-moz-range-thumb {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: #c9d1de;
+  border: 2px solid #1e2229;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.45);
+  transition: transform 120ms cubic-bezier(0.16, 1, 0.3, 1), background-color 120ms ease;
+}
+
+input[type="range"].studio-slider::-moz-range-thumb:hover {
+  transform: scale(1.14);
+  background: #ff8c24;
+}
+
+input[type="range"].studio-slider-accent::-webkit-slider-thumb {
+  background: #ff8c24;
+  border-color: #1a1d23;
+}
+
+input[type="range"].studio-slider-accent::-moz-range-thumb {
+  background: #ff8c24;
+  border-color: #1a1d23;
+}
+
+/* Vertical mixer fader styling */
+input[type="range"].mixer-fader {
+  -webkit-appearance: none;
+  appearance: none;
+  writing-mode: vertical-lr;
+  direction: rtl;
+  width: 24px;
+  height: 168px;
+  background: transparent;
+  outline: none;
+  cursor: pointer;
+}
+
+input[type="range"].mixer-fader::-webkit-slider-runnable-track {
+  width: 6px;
+  border-radius: 999px;
+  background: #121519;
+  border: 1px solid #353b46;
+}
+
+input[type="range"].mixer-fader::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 24px;
+  height: 14px;
+  margin-left: -10px;
+  border-radius: 3px;
+  background: #d2d8e2;
+  border: 1px solid #14171b;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.5), 0 1px 3px rgba(0, 0, 0, 0.55);
+}
+
+input[type="range"].mixer-fader::-webkit-slider-thumb:hover {
+  background: #ff8c24;
+}
+
+input[type="range"].mixer-fader::-moz-range-track {
+  width: 6px;
+  border-radius: 999px;
+  background: #121519;
+  border: 1px solid #353b46;
+}
+
+input[type="range"].mixer-fader::-moz-range-thumb {
+  width: 24px;
+  height: 14px;
+  border-radius: 3px;
+  background: #d2d8e2;
+  border: 1px solid #14171b;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.55);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+.studio-scroll::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+.studio-scroll::-webkit-scrollbar-track {
+  background: #181b20;
+}
+
+.studio-scroll::-webkit-scrollbar-thumb {
+  background: #3a414d;
+  border-radius: 999px;
+}
+
+.studio-scroll::-webkit-scrollbar-thumb:hover {
+  background: #535c6b;
+}

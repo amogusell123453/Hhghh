@@ -1,0 +1,6 @@
+{
+  "name": "ТонСтудія",
+  "description": "Проста та зрозуміла веб-студія для запису звуку, зміни нот, створення бітів і мелодій.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
